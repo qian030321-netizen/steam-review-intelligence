@@ -1,0 +1,20 @@
+{
+  "all_tagged_patchnotes": 127,
+  "complete_event_game_months": 38,
+  "games_with_complete_events": 7,
+  "event_game_months_overlapping": 32,
+  "unweighted_event_mean_delta_pp": 2.0811112615866083,
+  "game_balanced_event_delta_pp": 1.1561402935763296,
+  "game_balanced_reference_delta_pp": -0.03717775512934437,
+  "game_balanced_event_minus_reference_pp": 1.193318048705674,
+  "share_of_events_with_positive_delta": 0.7105263157894737,
+  "reference_game_months": 178,
+  "bootstrap": {
+    "event_ci_low": -1.1555540889912572,
+    "event_ci_high": 4.007663873507737,
+    "reference_ci_low": -1.3066809380470032,
+    "reference_ci_high": 1.248895212970721,
+    "difference_ci_low": -1.536260832537375,
+    "difference_ci_high": 3.7445733856741406
+  }
+}
